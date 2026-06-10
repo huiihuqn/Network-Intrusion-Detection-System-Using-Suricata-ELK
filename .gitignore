@@ -1,0 +1,9 @@
+scripts/telegram_alert.py
+
+*.log
+*.json
+*.pcap
+*.pem
+*.key
+*.crt
+.env
