@@ -1,3 +1,16 @@
+## Features
+
+- Real-time intrusion detection with Suricata
+- Log collection using Filebeat
+- Data processing through Logstash
+- Data visualization with Kibana Dashboard
+- Telegram alert notification
+- Detection of:
+  - TCP SYN Scan
+  - Port Scan
+  - ICMP Flood
+  - UDP Flood
+  - HTTP Flood
 # Network Intrusion Detection System Using Suricata, ELK Stack and Telegram Alert
 
 ## Overview
